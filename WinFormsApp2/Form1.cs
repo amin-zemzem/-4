@@ -19,12 +19,14 @@ namespace WinFormsApp2 //Земзем Амин Мурадович
         {
             double x, y, final;
 
+            // Проверка ввода числа в textBox1
             if (!double.TryParse(textBox1.Text, out x))
             {
                 MessageBox.Show($"Неверный формат числа {textBox1.Text}!");
                 return;
             }
 
+            // Проверка ввода числа в textBox2
             if (!double.TryParse(textBox2.Text, out y))
             {
                 MessageBox.Show($"Неверный формат числа {textBox2.Text}!");
