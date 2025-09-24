@@ -1,4 +1,4 @@
-namespace WinFormsApp2 // Сорокин Владимир Андреевич
+namespace WinFormsApp2
 {
     public partial class Form1 : Form
     {
@@ -17,23 +17,22 @@ namespace WinFormsApp2 // Сорокин Владимир Андреевич
         private void button1_Click(object sender, EventArgs e)
         {
             double x, y, final;
-            bool rez1 = double.TryParse(textBox1.Text, out x);
-            if (rez1 == false)
+
+            if (!double.TryParse(textBox1.Text, out x))
             {
                 MessageBox.Show($"Неверный формат числа {textBox1.Text}!");
                 return;
             }
-            bool rez2 = double.TryParse(textBox1.Text, out y);
-            if (rez2 == false)
+
+            if (!double.TryParse(textBox2.Text, out y))
             {
                 MessageBox.Show($"Неверный формат числа {textBox2.Text}!");
                 return;
             }
 
-            double xInRadians = x * (Math.PI / 180);
-            double yInRadians = y * (Math.PI / 180);
 
-            final = 2 * (Math.Sin(xInRadians) + Math.Cos(yInRadians));
+            final = (5 * Math.Sin(x) + 3 * y) * 2;
+
             label2.Text = final.ToString();
         }
 
@@ -43,6 +42,11 @@ namespace WinFormsApp2 // Сорокин Владимир Андреевич
         }
 
         private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
         {
 
         }

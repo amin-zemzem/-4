@@ -41,7 +41,7 @@
             // 
             // button1
             // 
-            button1.Location = new Point(377, 142);
+            button1.Location = new Point(395, 143);
             button1.Name = "button1";
             button1.Size = new Size(75, 23);
             button1.TabIndex = 0;
@@ -65,6 +65,7 @@
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(39, 23);
             textBox1.TabIndex = 3;
+            textBox1.TextChanged += textBox1_TextChanged;
             // 
             // textBox2
             // 
@@ -89,7 +90,7 @@
             label3.Name = "label3";
             label3.Size = new Size(48, 15);
             label3.TabIndex = 6;
-            label3.Text = "2 * (Sin(";
+            label3.Text = "(5 * Sin(";
             label3.Click += label3_Click;
             // 
             // label4
@@ -97,9 +98,9 @@
             label4.AutoSize = true;
             label4.Location = new Point(361, 146);
             label4.Name = "label4";
-            label4.Size = new Size(15, 15);
+            label4.Size = new Size(28, 15);
             label4.TabIndex = 7;
-            label4.Text = "))";
+            label4.Text = ") * 2";
             label4.Click += label4_Click;
             // 
             // label5
@@ -116,9 +117,9 @@
             label6.AutoSize = true;
             label6.Location = new Point(288, 146);
             label6.Name = "label6";
-            label6.Size = new Size(31, 15);
+            label6.Size = new Size(21, 15);
             label6.TabIndex = 9;
-            label6.Text = "Cos(";
+            label6.Text = "3 *";
             // 
             // Form1
             // 
