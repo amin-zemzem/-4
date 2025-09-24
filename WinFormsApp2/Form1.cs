@@ -1,4 +1,4 @@
-namespace WinFormsApp2
+namespace WinFormsApp2 //Земзем Амин Мурадович
 {
     public partial class Form1 : Form
     {
